@@ -1,0 +1,155 @@
+[
+  {
+    "name": "CS:GO",
+    "genre": "Shooter",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 2,
+    "size_gb": 20,
+    "rating": 8.5
+  },
+  {
+    "name": "Valorant",
+    "genre": "Shooter",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 2,
+    "size_gb": 20,
+    "rating": 8.5
+  },
+  {
+    "name": "The Witcher 3: Wild Hunt",
+    "genre": "RPG",
+    "min_ram": 6,
+    "min_cpu": 4,
+    "min_gpu": 4,
+    "size_gb": 50,
+    "rating": 9.8
+  },
+  {
+    "name": "Minecraft",
+    "genre": "Sandbox",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 1,
+    "size_gb": 1,
+    "rating": 9.0
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "genre": "Action RPG",
+    "min_ram": 8,
+    "min_cpu": 6,
+    "min_gpu": 6,
+    "size_gb": 70,
+    "rating": 8.0
+  },
+  {
+    "name": "Dota 2",
+    "genre": "MOBA",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 2,
+    "size_gb": 15,
+    "rating": 8.2
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "genre": "Action-Adventure",
+    "min_ram": 8,
+    "min_cpu": 4,
+    "min_gpu": 4,
+    "size_gb": 110,
+    "rating": 9.5
+  },
+  {
+    "name": "Apex Legends",
+    "genre": "Battle Royale",
+    "min_ram": 6,
+    "min_cpu": 4,
+    "min_gpu": 4,
+    "size_gb": 60,
+    "rating": 8.4
+  },
+  {
+    "name": "Forza Horizon 5",
+    "genre": "Racing",
+    "min_ram": 8,
+    "min_cpu": 4,
+    "min_gpu": 6,
+    "size_gb": 110,
+    "rating": 9.1
+  },
+  {
+    "name": "Hades",
+    "genre": "Roguelike",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 1,
+    "size_gb": 15,
+    "rating": 9.6
+  },
+  {
+    "name": "Elden Ring",
+    "genre": "Action RPG",
+    "min_ram": 12,
+    "min_cpu": 6,
+    "min_gpu": 6,
+    "size_gb": 60,
+    "rating": 9.7
+  },
+  {
+    "name": "Terraria",
+    "genre": "Sandbox",
+    "min_ram": 4,
+    "min_cpu": 2,
+    "min_gpu": 1,
+    "size_gb": 1,
+    "rating": 9.3
+  },
+  {
+    "name": "Stardew Valley",
+    "genre": "Simulation",
+    "min_ram": 2,
+    "min_cpu": 1,
+    "min_gpu": 1,
+    "size_gb": 1,
+    "rating": 9.5
+  },
+  {
+    "name": "Rainbow Six Siege",
+    "genre": "Tactical Shooter",
+    "min_ram": 6,
+    "min_cpu": 4,
+    "min_gpu": 4,
+    "size_gb": 60,
+    "rating": 8.7
+  },
+  {
+    "name": "Red Dead Redemption 2",
+    "genre": "Action-Adventure",
+    "min_ram": 8,
+    "min_cpu": 6,
+    "min_gpu": 6,
+    "size_gb": 150,
+    "rating": 9.9
+  },
+  {
+    "name": "Portal 2",
+    "genre": "Puzzle",
+    "min_ram": 2,
+    "min_cpu": 2,
+    "min_gpu": 1,
+    "size_gb": 8,
+    "rating": 9.8
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "genre": "RPG",
+    "min_ram": 8,
+    "min_cpu": 6,
+    "min_gpu": 6,
+    "size_gb": 150,
+    "rating": 9.7
+  }
+]
